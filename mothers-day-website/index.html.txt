@@ -1,0 +1,262 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Mother's Day Mama 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fff0f5, #fffafc);
+      overflow-x: hidden;
+      color: #444;
+    }
+
+    .floating-hearts {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255, 105, 180, 0.25);
+      animation: float 10s linear infinite;
+      font-size: 24px;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-120vh) scale(1.2);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(10px);
+      padding: 50px 30px;
+      border-radius: 30px;
+      box-shadow: 0 10px 40px rgba(255, 105, 180, 0.15);
+    }
+
+    .main-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 5rem;
+      color: #ff4f87;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: #777;
+      margin-bottom: 30px;
+    }
+
+    .message {
+      font-size: 1.2rem;
+      line-height: 2;
+      color: #555;
+      margin-top: 20px;
+    }
+
+    .gallery-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .gallery-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4rem;
+      color: #ff4f87;
+      margin-bottom: 50px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 35px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .photo-card {
+      background: white;
+      padding: 15px 15px 25px;
+      border-radius: 25px;
+      width: 320px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: 0.4s ease;
+      transform: rotate(-2deg);
+    }
+
+    .photo-card:nth-child(2) {
+      transform: rotate(2deg);
+    }
+
+    .photo-card:nth-child(3) {
+      transform: rotate(-1deg);
+    }
+
+    .photo-card:hover {
+      transform: scale(1.03);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 430px;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .caption {
+      margin-top: 15px;
+      color: #777;
+      font-size: 1rem;
+    }
+
+    .footer {
+      padding: 60px 20px;
+      text-align: center;
+      color: #777;
+      font-size: 1rem;
+    }
+
+    .love {
+      color: #ff4f87;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .main-title {
+        font-size: 3.5rem;
+      }
+
+      .gallery-title {
+        font-size: 3rem;
+      }
+
+      .message {
+        font-size: 1rem;
+      }
+
+      .photo-card {
+        width: 90%;
+      }
+
+      .photo-card img {
+        height: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="floating-hearts">
+    <div class="heart" style="left:10%; animation-delay:0s;">💖</div>
+    <div class="heart" style="left:20%; animation-delay:2s;">🌸</div>
+    <div class="heart" style="left:35%; animation-delay:4s;">💗</div>
+    <div class="heart" style="left:50%; animation-delay:1s;">✨</div>
+    <div class="heart" style="left:65%; animation-delay:3s;">💞</div>
+    <div class="heart" style="left:80%; animation-delay:5s;">🌷</div>
+    <div class="heart" style="left:90%; animation-delay:2s;">💖</div>
+  </div>
+
+  <div class="container">
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="main-title">Happy Mother’s Day Mama 💖</h1>
+
+        <p class="subtitle">
+          To the most beautiful and loving mother in the world 🌸
+        </p>
+
+        <div class="message">
+          Happiest Mother’s Day, Mama 💖<br><br>
+
+          I love you the most in this whole world.<br>
+          Thank you for always loving me, supporting me,
+          and being my safe place.<br><br>
+
+          You are the most beautiful blessing in my life.<br>
+          Love you forever and always 🌷
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <h2 class="gallery-title">My Beautiful Mama ✨</h2>
+
+      <div class="gallery">
+
+        <div class="photo-card">
+          <img src="photo1.jpeg" alt="Mama Photo">
+          <div class="caption">Elegant, beautiful, and full of love 💕</div>
+        </div>
+
+        <div class="photo-card">
+          <img src="photo2.jpeg" alt="Mama Photo">
+          <div class="caption">My comfort place forever 🌸</div>
+        </div>
+
+        <div class="photo-card">
+          <img src="photo3.jpeg" alt="Mama Photo">
+          <div class="caption">The heart of our home 💖</div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="footer">
+      Made with endless <span class="love">love</span> for Mama 🌷
+    </footer>
+
+  </div>
+
+</body>
+</html>
+```
